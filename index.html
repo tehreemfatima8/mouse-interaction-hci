@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Fitts Law Experiment</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="panel">
+
+<div class="stats">
+<span id="trial">Trial: 0</span>
+<span id="avg">Avg Time: -- ms</span>
+<span id="last">Last Time: -- ms</span>
+</div>
+
+<div class="controls">
+
+Target Size (W):
+<select id="sizeSelect">
+<option value="60">Small</option>
+<option value="100" selected>Medium</option>
+<option value="140">Large</option>
+</select>
+
+Distance (D):
+<select id="distanceSelect">
+<option value="200">Near</option>
+<option value="350" selected>Mid</option>
+<option value="500">Far</option>
+</select>
+
+Obstacles:
+<select id="obstacleSelect">
+<option value="0">Off</option>
+<option value="1">1</option>
+<option value="2">2</option>
+<option value="3">3</option>
+<option value="4">4</option>
+</select>
+
+<button id="startBtn">Start</button>
+<button id="resetBtn">Reset</button>
+<button id="downloadBtn">Download CSV</button>
+
+</div>
+
+</div>
+
+<canvas id="canvas" width="900" height="450"></canvas>
+
+<script src="script.js"></script>
+
+</body>
+</html>
